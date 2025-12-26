@@ -1,0 +1,5 @@
+# //the file which we write here that file will be ignored while pushing in github
+
+# it only shows in local computer
+
+.env

@@ -1,0 +1,18 @@
+
+
+//set up backend project 
+
+npm init -y
+
+//install express
+
+npm install express
+
+//make changes in package
+
+type : module
+
+//finally coding server
+
+
+if additional servers require install them
