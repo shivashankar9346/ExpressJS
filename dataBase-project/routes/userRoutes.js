@@ -23,7 +23,7 @@ router.get("/", async (req, res) => {
  */
 router.post("/", async (req, res) => {
   try {
-    const { name, age, gender } = req.body;
+    const { name, age, gender,email } = req.body;
 
     if (!name) {
       return res.status(400).json({ message: "Name is required" });
@@ -33,6 +33,7 @@ router.post("/", async (req, res) => {
       name,
       age,
       gender,
+      email
     });
 
     res.status(201).json({
